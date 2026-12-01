@@ -1,46 +1,52 @@
-DANH SÁCH ẢNH ĐĂNG KÈM BÀI 1 · “THÁNH CHỈ” SỐ 87
+DANH SÁCH ẢNH ĐĂNG KÈM BÀI 1 · “THÁNH CHỈ” SỐ 87 (bản 2)
 
-Ảnh có tên “anh/…png” là ảnh mới làm, nằm trong thư mục anh/ cạnh tệp này.
+Ảnh có tên “anh/…png” là ảnh mới làm, nằm trong thư mục anh/ cạnh tệp này (11 ảnh, 2160 x 2700 điểm ảnh, tỉ lệ 4:5).
 Các ảnh còn lại là ảnh gốc trong bộ công khai trên Drive (đường dẫn kèm theo, đã kiểm tra là đang ở chế độ ai có link đều xem được).
 
 
-A. KHI ĐĂNG BẢN ĐẦY ĐỦ (01_BAI_1_..._BAN_DAY_DU.txt) · 16 ảnh, theo thứ tự
+A. KHI ĐĂNG BẢN ĐẦY ĐỦ (01_BAI_1_..._BAN_DAY_DU.txt) · 19 ảnh, theo thứ tự các mục trong bài
 
-01  anh/01_bia.png                         Bìa: “Thánh chỉ” số 87, ba câu chốt
-02  Công văn 87, trang 1                    https://drive.google.com/file/d/1RvtW_gSP75c8fpWz1p8H1hOEmtuIynbj/view
-03  Công văn 87, trang 2                    https://drive.google.com/file/d/1j3mkKe2XszFDaXPFC1zGUH73tsFU4nLd/view
-04  anh/03_cong_bang.png                   Bốn nhóm, việc trước và sau khi giảm, điểm 2-1-1-1
-05  anh/02_ai_nhin_cung_thay.png           Bốn chỗ không cần chuyên môn cũng thấy
-06  Slide 06.01 “Đặc điểm cấu tạo và chịu lực”   https://drive.google.com/file/d/1OsywwVOlVsfUgeNlVzfZQKEqQNVdtbS0/view
-07  Slide 06.03 “Kết luận”                  https://drive.google.com/file/d/1I3kMc7PtYxknE4sM7lS6qx5g1rDa74hm/view
-08  Biểu trưng gốc 05.1                     https://drive.google.com/file/d/1Wg7u2MCOxKHdDjn0GIRtiJi1Ba2ZC4Z8/view
-09  Bức vẽ trong tiết dạy 05.2              https://drive.google.com/file/d/1I7VOBgKoz3YpjpF-XUJmWqMwiC-OURnP/view
-10  Thu nhỏ nguyên biểu trưng vào khung thoi 05.3   https://drive.google.com/file/d/1PBpvDYwm9Sd14BqmK9ZjeM3AfvjKlXUc/view
-11  anh/04_hai_choi_mot.png                Góp ý gốc và câu trong Công văn 87
-12  anh/05_tiet_stem.png                   “Tiết STEM”: có ngày 27/10, mất ngày 24/12
-13  anh/06_cong_van_thay_quyet_dinh.png    Đơn khiếu nại, công văn, các điều luật
-14  Công văn 6689, trang 3 (điểm cộng, điểm trừ)   https://drive.google.com/file/d/18yjeqTJ_3aOthkKUHUlpvKOQmZt-om2k/view
-15  anh/07_sau_mat_xich.png                Tổng hợp: sáu mắt xích, một con dấu
-16  PL1 tóm lược (2 trang có mã QR)         lấy ảnh 05–06 trong bộ ảnh cũ “01_ANH_DANG_THEO_THU_TU”
+01  anh/01_bia.png                          Bìa: “Thánh chỉ” số 87, ba câu chốt
+02  Công văn 87, trang 1                     https://drive.google.com/file/d/1RvtW_gSP75c8fpWz1p8H1hOEmtuIynbj/view
+03  Công văn 87, trang 2                     https://drive.google.com/file/d/1j3mkKe2XszFDaXPFC1zGUH73tsFU4nLd/view
+04  anh/02_noi_mot_dang_lam_mot_neo.png     Mục 1: lời trong công văn và việc làm
+05  anh/03_cong_bang_ao.png                 Mục 2: bốn nhóm, ba lớp bất công
+06  Công văn 6689, trang 3 (điểm cộng, điểm trừ)   https://drive.google.com/file/d/18yjeqTJ_3aOthkKUHUlpvKOQmZt-om2k/view
+07  anh/04_giau_ten_giau_viec.png           Mục 3: giấu tên nhà co giãn, giấu mô hình trượt
+08  anh/05_hai_choi_mot.png                 Mục 4: góp ý gốc và câu trong Công văn 87
+09  anh/06_mo_bai_giang_ra.png              Mục 5: bốn chỗ trong bài giảng
+10  Slide 06.01 “Đặc điểm cấu tạo và chịu lực”   https://drive.google.com/file/d/1OsywwVOlVsfUgeNlVzfZQKEqQNVdtbS0/view
+11  Slide 06.03 “Kết luận”                   https://drive.google.com/file/d/1I3kMc7PtYxknE4sM7lS6qx5g1rDa74hm/view
+12  Biểu trưng gốc 05.1                      https://drive.google.com/file/d/1Wg7u2MCOxKHdDjn0GIRtiJi1Ba2ZC4Z8/view
+13  Bức vẽ trong tiết dạy 05.2               https://drive.google.com/file/d/1I7VOBgKoz3YpjpF-XUJmWqMwiC-OURnP/view
+14  Thu nhỏ nguyên biểu trưng vào khung thoi 05.3   https://drive.google.com/file/d/1PBpvDYwm9Sd14BqmK9ZjeM3AfvjKlXUc/view
+15  anh/07_tiet_stem.png                    Mục 6: “tiết STEM” có ngày 27/10, mất ngày 24/12
+16  anh/08_cong_van_thay_quyet_dinh.png     Mục 7: đơn khiếu nại, công văn, các điều luật (đã khớp bản gốc)
+17  anh/09_danh_trao_truot_pham_tru.png     Mục 8, 9: đánh tráo đối tượng, trượt phạm trù
+18  anh/10_ba_tam_doan_luan.png             Mục 10: ba tam đoạn luận
+19  anh/11_sau_mat_xich.png                 Tổng hợp: sáu mắt xích, một con dấu
 
-Nếu muốn có thêm ảnh đơn khiếu nại 11/12/2025 (trang tiêu đề và trang bốn yêu cầu), dùng ảnh 03 trong bộ ảnh cũ, đặt sau ảnh 13.
+Nếu muốn có thêm ảnh đơn khiếu nại 11/12/2025 (trang tiêu đề và trang bốn yêu cầu), dùng ảnh 03 trong bộ ảnh cũ “01_ANH_DANG_THEO_THU_TU”, đặt sau ảnh 16.
 
 
-B. KHI ĐĂNG BẢN NGẮN (02_BAI_1_..._BAN_NGAN.txt) · 9 ảnh
+B. KHI ĐĂNG BẢN NGẮN (02_BAI_1_..._BAN_NGAN.txt) · 12 ảnh, theo thứ tự các điểm trong bài
 
 01  anh/01_bia.png
 02  Công văn 87, trang 1
 03  Công văn 87, trang 2
-04  anh/03_cong_bang.png
-05  anh/02_ai_nhin_cung_thay.png
-06  anh/04_hai_choi_mot.png
-07  anh/05_tiet_stem.png
-08  anh/06_cong_van_thay_quyet_dinh.png
-09  anh/07_sau_mat_xich.png
+04  anh/02_noi_mot_dang_lam_mot_neo.png     điểm 1
+05  anh/03_cong_bang_ao.png                 điểm 2
+06  anh/04_giau_ten_giau_viec.png           điểm 3
+07  anh/05_hai_choi_mot.png                 điểm 4
+08  anh/09_danh_trao_truot_pham_tru.png     điểm 5, 6
+09  anh/10_ba_tam_doan_luan.png             điểm 7
+10  anh/06_mo_bai_giang_ra.png              điểm 8
+11  anh/07_tiet_stem.png                    điểm 9
+12  anh/08_cong_van_thay_quyet_dinh.png     điểm 10
 
 
 C. KIỂM TRA TRƯỚC KHI ĐĂNG ẢNH
 
-• Ảnh 09 (bức vẽ biểu trưng 05.2): xem kỹ, không để lộ mặt hay tên học sinh.
+• Ảnh 13 (bức vẽ biểu trưng 05.2): xem kỹ, không để lộ mặt hay tên học sinh.
 • Ảnh 02, 03 (Công văn 87): trang 1 có dòng “Kính gửi: Ông Trần Duy Tuệ”; trang 2 có họ tên và chữ ký Hiệu trưởng. Bài viết không nêu tên ai; nếu muốn nhất quán, che họ tên Hiệu trưởng, giữ chức danh.
-• Facebook sẽ nén ảnh. Các ảnh mới làm có kích thước 2160 x 2700 điểm ảnh (tỉ lệ 4:5), đọc rõ trên điện thoại khi bấm vào xem.
+• Facebook sẽ nén ảnh. Các ảnh mới làm đọc rõ trên điện thoại khi bấm vào xem.

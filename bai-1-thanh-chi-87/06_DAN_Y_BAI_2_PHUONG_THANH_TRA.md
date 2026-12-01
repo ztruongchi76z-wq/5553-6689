@@ -6,7 +6,7 @@ Hướng bài (đúng ý anh ban đầu): **tôi chỉ ra được phường, Th
 
 Tên gợi ý: “Khâm thử” hoặc “Biệt vô âm tín” (như kế hoạch cũ).
 
-## A. Thông báo 5553 ngày 28/8/2026 của Chủ tịch UBND phường (08.1–08.3)
+## A. Thông báo 5553 ngày 28/8/2026 của Chủ tịch UBND phường (08.1 đến 08.3)
 
 1. **Không thụ lý mà đã kết luận.** Tên văn bản: “Về việc không thụ lý giải quyết tố cáo”. Bên trong: “Kết quả xác minh nội dung tố cáo như sau”, rồi ba mục kết luận: đơn khiếu nại 11/12/2025 “nội dung thể hiện là đơn kiến nghị, phản ánh”; trường trả lời “dưới hình thức Công văn là đúng”; nhà trường “thận trọng, cầu thị và khách quan”. Không có quyết định thụ lý, không có kết luận nội dung tố cáo, không có quyết định giải quyết khiếu nại.
 2. **98 ngày cho một bước luật cho 07 ngày làm việc.** Thông báo tự ghi phường nhận Công văn 1436 ngày 22/5/2026 và tự ghi đang ở bước “xử lý ban đầu thông tin tố cáo, kiểm tra, xác minh thông tin về người tố cáo, điều kiện thụ lý tố cáo”. Khoản 1 Điều 24 Luật Tố cáo 2018: 07 ngày làm việc, tối đa 10 ngày làm việc. Ký ngày 28/8/2026, sau 98 ngày. (So sánh dễ hiểu: thời hiệu khiếu nại của dân là 90 ngày, quá là mất quyền.)
@@ -45,7 +45,7 @@ Ngày 19/11/2026: 9 bưu gửi. Thanh tra Chính phủ không nhận đơn (theo
 
 ## F. Đường dẫn công khai cho Bài 2 (đã kiểm “ai có link đều xem được”)
 
-* TB 5553 bản chép trang 1–2: https://docs.google.com/document/d/1uEKTEfy8UMYE1x2xCtXjk5rp3KzW7tmyB8OVa_XwI8w/edit?usp=sharing
+* TB 5553 bản chép trang 1, 2: https://docs.google.com/document/d/1uEKTEfy8UMYE1x2xCtXjk5rp3KzW7tmyB8OVa_XwI8w/edit?usp=sharing
 * TB 5553 trang 3 (ảnh gốc): https://drive.google.com/file/d/1TzhyQu3tQaZi20FOzZy1LTrFKZbjsizM/view
 * CV 6689 bản chép: https://docs.google.com/document/d/1V28LpeBY3jc2_PkOhHUd9w5kE0Al2bFtuHVcpYkkOoU/edit?usp=sharing
 * Phiếu chuyển 2329: https://docs.google.com/document/d/1sUk4XNHn0aCDJQh9j1IQmzKG_bVK2Ef8yCq31P41Y_g/edit?usp=sharing
