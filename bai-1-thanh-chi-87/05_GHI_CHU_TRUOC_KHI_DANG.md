@@ -1,6 +1,6 @@
-# Ghi chú trước khi đăng Bài 1 · “Thánh chỉ” số 87 (bản 2)
+# Ghi chú trước khi đăng Bài 1 · “Thánh chỉ” số 87 (bản 3)
 
-Soạn ngày 01/12/2026. Tệp này để anh dùng, không đăng lên Facebook.
+Cập nhật ngày 02/12/2026. Tệp này để anh dùng, không đăng lên Facebook.
 
 ## 0. Việc cần làm ngay (bảo mật)
 
@@ -15,40 +15,36 @@ Các ảnh vận đơn trong thư mục này cũng có số điện thoại và 
 
 | Tệp | Độ dài | Dùng khi |
 |---|---|---|
-| `01_BAI_1_THANH_CHI_87_BAN_DAY_DU.txt` | khoảng 22.200 ký tự | Đăng trên trang của anh (ưu tiên). Facebook nhận tới khoảng 63.000 ký tự. |
-| `02_BAI_1_THANH_CHI_87_BAN_NGAN.txt` | khoảng 9.200 ký tự | Chia sẻ vào các nhóm, hoặc nếu muốn bài gọn |
-| `03_BINH_LUAN_GHIM.txt` | | Bình luận đầu tiên, ghim lên trên (đã thêm link văn bản luật trên trang Chính phủ) |
-| `04_DANH_SACH_ANH.txt` + thư mục `anh/` | 11 ảnh mới | Thứ tự ảnh cho từng bản (19 ảnh bản đầy đủ, 12 ảnh bản ngắn) |
+| `01_BAI_1_THANH_CHI_87_BAN_DAY_DU.txt` | khoảng 15.400 ký tự | Đăng trên trang của anh (ưu tiên) |
+| `02_BAI_1_THANH_CHI_87_BAN_NGAN.txt` | khoảng 6.100 ký tự | Chia sẻ vào các nhóm, hoặc nếu muốn bài gọn |
+| `03_BINH_LUAN_GHIM.txt` | | Bình luận đầu tiên, ghim lên trên (có link văn bản luật trên trang Chính phủ) |
+| `04_DANH_SACH_ANH.txt` + thư mục `anh/` | 12 ảnh mới | Thứ tự ảnh cho từng bản (20 ảnh bản đầy đủ, 10 ảnh bản ngắn) |
 
-## 2. Bản 2 đã sửa những gì
+## 2. Bản 3 đã sửa những gì
 
-**Theo hai file nguyên tắc của anh** (“O-nguyên tắc.txt” và “Nguyen_tac_soan_don.md”):
+**Ba lỗi kiến thức GPT chỉ ra, đã sửa ở cả bài đầy đủ, bài ngắn và ảnh 05:**
 
-* Bỏ hết các câu báo trước kiểu “Những điều dưới đây không cần chuyên môn, ai cũng tự thấy được”, “Không cần học Vật lý cũng thấy”, “Ai từng làm việc nhóm đều tự thấy”. Thẻ ảnh “Không cần chuyên môn cũng thấy” đổi thành “Mở bài giảng ra”.
-* Bỏ các câu tự đặt phản bác rồi tự trả lời: “Đúng, người góp ý là vợ tôi. Nhưng…”, “Điều ấy chưa xảy ra. Cảnh báo sinh ra là để nó không xảy ra.”
-* Câu ngắn, ít thuật ngữ. Phần luật chỉ còn một đoạn, dùng đúng chữ của văn bản gốc.
-* Kiểm bằng máy: không còn dấu gạch dài, “đặt cạnh”, “đối chiếu được”, “khép lại”, “dữ kiện”, “nhánh khả dĩ”, “Trong khi đó”.
+* Bỏ câu “trong khung chỉ có hai hình chữ nhật, không có hình bình hành nào”: hình chữ nhật cũng là hình bình hành. Thay bằng hai dòng chú thích của chính sơ đồ (“phân chia lực sang các hình bình hành” và “phân chia lực sang các thanh thẳng đứng và thanh chéo”) cùng câu “Lực truyền qua các thanh và khớp có thật của cây cầu”.
+* Bỏ ý “một hình không thể vừa cứng vừa mềm”. Thay bằng cách nói trong tâm thư của anh: khung có khớp xoay thì đổi góc được (nhờ vậy thang nâng lên xuống), thanh chéo tạo hai tam giác mới giữ khung khỏi biến dạng; rồi hỏi: cái giữ khung khỏi biến dạng là hình ban đầu hay thanh chéo?
+* Bỏ ví dụ “chụp nghiêng cánh cửa chữ nhật thì trên ảnh thành hình bình hành” (ảnh phối cảnh không giữ được song song). Thay bằng chính học liệu: mặt chữ nhật của tháp cầu, chụp nghiêng, được gọi là hình bình hành; hình trên ảnh đổi theo góc chụp. Hình vẽ trong ảnh 05 cũng vẽ lại cho đúng phối cảnh.
 
-**Theo khung anh nêu**, bài đầy đủ giờ có 10 mục:
+**Văn phong và mức khẳng định, theo góp ý của GPT:**
 
-1. Nói một đằng, làm một nẻo (tự vả): bốn cặp “lời trong công văn” và “việc làm”.
-2. Công bằng ảo, bất công ba lớp: bốn thời điểm (trước phản ánh, sau khi giảm, lúc chấm, lúc hạ điểm) và lúc trả lời khiếu nại. Ba lớp: với Nhóm 3 khi chia việc, với ba nhóm kia khi chấm, với Nhóm 3 lần nữa khi hạ điểm. Có thêm Công văn 4809, 6689 và chi tiết “bảo đảm quyền lợi chính đáng của học sinh”.
-3. Giấu tên một mô hình, giấu một nhiệm vụ: nhà co giãn (“tháo lắp cột nhà”), mô hình trượt, câu “giáo viên sẽ hướng dẫn”, để kết luận “không vượt tầm, không phi sư phạm”.
-4. Hai chọi một.
-5. Mở bài giảng ra: hình bình hành vừa cứng vừa mềm, sơ đồ lực, nét vẽ thêm, cầu do AI dựng, ảnh chụp nghiêng, biểu trưng.
-6. “Tiết STEM” có rồi mất.
-7. Đơn khiếu nại thành “đơn phản ánh”.
-8. Đánh tráo đối tượng: vật chứng, nội dung thành số phiếu, thời điểm, người bị xét.
-9. Trượt phạm trù: chín cặp “hỏi một đằng, đáp một nẻo”.
-10. Ba tam đoạn luận: ở trích yếu, ở chữ “Nên”, và “cái đã sửa coi như chưa từng sai”.
+* Bỏ “Lý Thông cướp công Thạch Sanh”, “Tôi không xin ai thương”, lời bình sau câu của cháu (giờ chỉ để nguyên lời cháu), câu “các cấp đã tự đọc nó như có chữ Khâm thử” (để dành cho bài 2).
+* Câu “tiết STEM ấy được bịa ra” đổi thành hai câu hỏi: “Nếu là tiết STEM, hồ sơ STEM ở đâu? Nếu không phải, ‘tiết STEM’ hôm ấy từ đâu ra?” (xem mục 4).
+* Không dùng “phiếu”, “biểu quyết” cho việc trong Công văn 87; chỉ dùng “đếm ý kiến”, đúng như công văn ghi “01 ý kiến”.
 
-Nguồn chính: “Tự vả soạn lại (update)”, “Phản biện mới soạn”, “Công bằng ảo”, “2.2.4- Chat vs qwe”, bản nháp “Hai chọi một” ngày 26/11 của anh.
+**Đổi trọng tâm:** GPT nhận xét đúng là bản trước biến bài đăng thành một PL1 thứ hai. Bản 3 coi Công văn 87 là tiền đề. Trọng tâm là khoảng 40 em, giáo dục ngược, và vì sao mọi người cần lên tiếng. Các khung anh yêu cầu (tự vả, công bằng ảo và bất công ba lớp, giấu tên mô hình và nhiệm vụ giao thêm, hai chọi một, đánh tráo đối tượng, trượt phạm trù, tam đoạn luận “cái đã sửa coi như chưa từng sai”) vẫn có, nhưng gói gọn trong bốn mục đầu. Phần phân tích đầy đủ để PL1 và ma trận lo.
 
-**Sửa sai của bản 1:**
+**Khung bài đầy đủ:** mở bài (Khâm thử, ba câu của Công văn 87, vì sao viết lúc này); 1/ Công bằng với cả bốn nhóm?; 2/ Hai chọi một (kèm bài giảng); 3/ Ai đã xác minh, và xác minh việc gì? (kèm “tiết STEM”); 4/ Đơn khiếu nại thành “đơn phản ánh” (kèm luật và “thánh chỉ”); 5/ Giáo dục ngược; 6/ Vì sao tôi cần mọi người lên tiếng; Tôi xin một việc.
 
-* Bản 1 ghi Điều 2 Nghị định 124 có “đối tượng áp dụng gồm đơn vị sự nghiệp công lập và người có thẩm quyền trong đơn vị ấy”. Câu này lấy theo đoạn anh dán, **không đúng văn bản gốc** (xem mục 3). Bản 2 đã sửa, cả trong bài lẫn trong ảnh 08.
-* Bản 1 ghi việc giao thêm là “gắn mô hình người hoặc con vật lên thang”. Hồ sơ của anh ghi đúng là **mô hình trượt trên thang: trượt mà không rơi, không ngã, không được dán keo**. Đã sửa ở bài và ở các ảnh 03, 07, 11.
-* Câu trích mục 2 Công văn 87 nay chép đủ, gồm cả “dễ gây nhầm lẫn cho học sinh”; tôi đã đọc lại hai trang công văn gốc để khớp từng câu trích.
+**Phần giáo dục ngược** lấy từ tâm thư gửi Chủ tịch nước ngày 16/11/2026 của anh: hai bài học và con dấu đỏ; biểu trưng như một lời tiên tri; trại giam; các thầy cô; kỹ sư và thẩm phán; khế ước không viết thành giấy; “khoảng 40 gia đình”; “những đổi mới khó hơn nhiều sẽ vào được lớp học bằng con đường nào?”. Lời cảnh báo của Công an tỉnh Lai Châu chỉ dẫn câu về kỹ sư, thẩm phán và sự sụp đổ của giáo dục, không dùng chữ “âm mưu”, để khỏi phải giải thích thêm.
+
+**Nền** theo bản “Hai chọi một” của Astra mà GPT chọn, có thêm các câu GPT đề nghị giữ. Đã bỏ hết “đặt cạnh” và dấu gạch dài trong các đoạn lấy từ bản ấy.
+
+**Ảnh:** 12 thẻ, thêm thẻ “Giáo dục ngược”, đánh số lại theo thứ tự bài.
+
+**Đã sửa từ bản 2 (vẫn giữ):** câu về Điều 2 Nghị định 124 đúng theo văn bản gốc (mục 3); việc giao thêm là mô hình trượt trên thang (không phải “gắn mô hình người hoặc con vật”); mọi câu trích Công văn 87 khớp hai trang gốc.
 
 ## 3. Căn cứ pháp lý: đã đối chiếu bản gốc
 
@@ -72,18 +68,19 @@ Mạng đã mở (anh bấm chấp nhận). Tôi tải văn bản từ **trang H
 
 ## 4. Những câu anh nên tự xem lại trước khi bấm đăng
 
-1. **“Tiết STEM ấy được bịa ra ngay tại buổi họp ngày 27/10”**: câu nặng nhất, theo đúng ý anh. Đặt sau các việc kiểm được (buổi họp không biên bản; 14 câu hỏi không được trả lời; Công văn 87 không có chữ STEM) và mở bằng “Tôi chỉ hiểu được một cách”.
-2. **Vợ anh được nêu hai lần** ở mục 4: “Người viết góp ý ấy là vợ tôi, nhóm trưởng Toán 8” và “Theo đề nghị của vợ tôi, ý kiến ấy được ghi vào biên bản”. Nếu chị không muốn, bỏ hai câu ấy và cân nhắc gỡ link bản chép góp ý.
+1. **“Tiết STEM”**: bản 3 chỉ nêu việc kiểm được (buổi họp không biên bản; câu hỏi bằng văn bản không được trả lời; Công văn 87 không có chữ STEM) rồi hỏi hai câu. Nếu anh vẫn muốn nói thẳng như bản trước, thêm sau hai câu hỏi: “Tôi chỉ hiểu được một cách: tiết STEM ấy được bịa ra ngay tại buổi họp ngày 27/10, để có cái mác che cho việc đã giao.” GPT cho rằng câu này đi xa hơn chứng cứ trực tiếp; tôi đồng ý với GPT.
+2. **Vợ anh được nêu một lần** ở mục 2 (“Người viết góp ý ấy là vợ tôi”), kèm chức “nhóm trưởng Toán 8”. Nếu chị không muốn, bỏ câu ấy và cân nhắc gỡ link bản chép góp ý.
 3. **Câu của cháu** “Ba đăng FB. Vô ích thôi ba ơi.” lấy từ đoạn trao đổi với GPT. Anh kiểm lại đúng lời cháu và cháu có đồng ý cho dùng không.
 4. **22 bộ hồ sơ, 137 yêu cầu, 1 yêu cầu được đáp ứng đầy đủ**: theo “Bức tranh toàn cảnh” chốt 04/11/2026.
-5. **Bưu gửi 19/11/2026**: tra cứu bưu điện ghi hai bưu gửi đến Chánh Thanh tra tỉnh đã phát ngày 21/11/2026, nên bài chỉ viết “tôi chưa nhận lại phiếu báo phát”.
-6. **Các chi tiết lấy từ hồ sơ của anh, tôi chưa tự xem tận mắt**: nét vẽ thêm trên ảnh cầu Cổng Vàng và cây cầu do AI dựng “bắc qua sông Cà Ty” (theo PL2); “góp ý gốc có năm ý” (theo bản nháp 26/11 và PL1); buổi họp tổ ngày 19/12 (theo bản chép góp ý); “ít nhất 28 lỗ khoan đồng tâm” (theo “Tự vả” và “Phản biện”); bàn nâng hướng dẫn bằng clip ca nhạc do AI tạo.
-7. **“Đến nay”**: hồ sơ 30/10/2025 không có văn bản trả lời; khiếu nại việc hạ điểm chưa có quyết định giải quyết. Nếu từ đầu tháng 12 có văn bản mới, sửa lại trước khi đăng.
+5. **Bốn lần xin gặp Hiệu trưởng không được tiếp** (30/10, 07/11, 22/12, 24/12/2025): theo bản nháp “Hai chọi một” ngày 26/11 của anh.
+6. **Các chi tiết lấy từ hồ sơ của anh, tôi chưa tự xem tận mắt**: nét vẽ thêm trên ảnh cầu Cổng Vàng, cây cầu do AI vẽ “bắc qua sông Cà Ty”, mặt chữ nhật của tháp cầu chụp nghiêng (theo PL2 và tâm thư); “ít nhất 28 lỗ chốt” (theo “Tự vả”, “Phản biện” và bản của Astra).
+7. **“Đến nay”**: khiếu nại việc hạ điểm chưa có quyết định giải quyết; chưa có kết luận chuyên môn nào về bài giảng. Nếu có văn bản mới, sửa lại trước khi đăng.
+8. **Tâm thư gửi Chủ tịch nước** (bản PDF anh gửi) có số định danh, số điện thoại và địa chỉ ở trang 6. Nếu định đính kèm tâm thư lên mạng, nhớ che các dòng ấy.
 
 **Tôi cố ý không đưa vào bài:**
 
 * Chuyện giáo viên thứ hai bỏ phiếu “không đồng ý” từng có mâu thuẫn với nhóm trưởng (“Tự vả”, mục I.1). Đó là chuyện riêng của một người thứ ba, đưa lên Facebook dễ bị coi là bôi nhọ. Nếu cần, để trong phụ lục gửi cơ quan có thẩm quyền.
-* Ví dụ “trả lại đồ thì không còn là trộm” trong “Chat vs qwe”: đúng logic, nhưng so giáo viên với kẻ trộm thì dễ bị bắt bẻ là xúc phạm. Bài dùng ví dụ “cầu nứt” và “bếp pha thêm nước” thay vào.
+* Ví dụ “trả lại đồ thì không còn là trộm” trong “Chat vs qwe”: đúng logic, nhưng so giáo viên với kẻ trộm thì dễ bị bắt bẻ là xúc phạm. Bài dùng ví dụ “cầu nứt” thay vào.
 * Chuyện vợ anh ngăn vì sắp đến kỳ thi: để giữ cho chị.
 
 ## 5. Đường dẫn
