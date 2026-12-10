@@ -91,6 +91,65 @@ nhưng vẫn để hiện địa chỉ nhà** trong vài văn bản của cơ qu
 Mức của cây A đúng với điều anh vừa chọn cho Công văn 4005 và 4006 ("che cccd & sđt
 là dc"). Nếu anh muốn hai cây cùng một mức thì phải che lại địa chỉ ở cây A.
 
+
+**B2 — Tên giáo viên bộ môn trong đơn công khai: ĐÃ KIỂM XONG, ĐƠN SẠCH.**
+
+Bản Đơn khiếu nại 11/12/2025 đang nằm trong cả hai cây là **bản đã che tên GVBM**:
+
+- Cây A, Chương III: `05 – Đơn khiếu nại 11-12-2025 (12.3).pdf`
+  (`14z3llxrRgxlrN23sw4FqGZ-nuMZ2uojU`)
+- Cây B, thư mục 02: `03 – 11-12-2025 – Đơn khiếu nại.pdf`
+  (`1NrmFqEUIhCS5rIW84aO6yqBoCKBXCQn4`)
+
+Hai tệp cùng dung lượng 1.008.547 byte — cùng một bản. Tôi rút toàn văn 3 trang: tên
+giáo viên bị thay bằng `▇▇▇ ▇▇▇` ở cả hai chỗ nhắc tới, và **không còn trong lớp text**
+(tìm chuỗi tên: không ra kết quả). Trang 2 có nhúng một ảnh trang; tôi bóc ảnh nhúng đó
+ra bằng `pdfimages` — cách này đi vòng qua mọi lớp phủ — và hộp che vẫn còn nguyên trong
+pixel. **Che thật, không bóc ra được.** Đơn cũng không có số CCCD, số điện thoại, email
+hay địa chỉ.
+
+**NHƯNG: việc che đó đang bị vô hiệu hoá ở chỗ khác.**
+
+Đơn viết: *"Căn cứ vào hình ảnh chụp màn hình trao đổi giữa giáo viên ▇▇▇ ▇▇▇ và học
+sinh (lúc 15:52)"*. Đúng tấm ảnh 15:52 ấy đang nằm công khai, **chưa che**, trong thư
+mục mà Bài 1 dẫn thẳng:
+
+> `Trước thao giảng` → `mo hinh Toan 8a1` → `gvbm - hd lam nha.jpg`
+> (`1g_5S8d1sCJoMYqJWfil8GcnP2qx0OWZ2`)
+
+Tấm này hiện **đầy đủ họ tên hiển thị của GVBM và ảnh đại diện có hình người**. Nội dung
+tin nhắn khớp từng chữ với câu đơn trích ("Mình sẽ thu nhỏ và mở rộng nhà bằng tay, tháo
+lắp cột nhà"), nên không thể là ảnh khác.
+
+Hệ quả: ba bài viết gọi cô là "GVBM", lá đơn che tên cô bằng hộp đen — nhưng độc giả bấm
+một cái vào link ở Bài 1 là biết tên cô. Công che trong đơn thành công cốc.
+
+Tôi **không tự sửa** tệp gốc của anh. Tôi đã dựng sẵn bản che, giữ nguyên mốc giờ 15:52
+mà đơn dẫn chiếu, câu hỏi của học sinh và nguyên văn câu trả lời của cô; chỉ phủ hộp xám
+lên tên hiển thị và ảnh đại diện — đúng bằng mức anh đã tự che trong đơn. Anh quyết có
+thay hay không.
+
+Tệp còn lại trong cùng thư mục, `gvbm - hd lam mo hinh.jpg`
+(`1rxqnreEqRmSJ9FeCFCvc6DrCkWrVY3ME`), chỉ hiện tên hội thoại dạng biển số `86A11671`,
+không có tên người, không có số điện thoại — nhẹ hơn nhiều, nhưng vẫn là một manh mối.
+
+**Tám ảnh tin nhắn với Hiệu trưởng: ĐÃ MỞ HẾT, KHÔNG LỘ SỐ ĐIỆN THOẠI.**
+
+Cây B `05.1`–`05.5` và cây A Chương I mục `05`, `06`, `15`: đều là ảnh chụp màn hình SMS
+trên iPhone, phần đầu chỉ hiện tên đã lưu trong danh bạ (`mr.Đăng`), không ảnh nào hiện
+số điện thoại, không ảnh nào mở thẻ thông tin liên hệ. Đây là loại ảnh dễ lộ số nhất nên
+tôi mở từng tấm, không đọc tên tệp.
+
+**Một điều chỉnh về cách diễn đạt.**
+
+Anh đã nói rõ: thông tin cá nhân được che trong hồ sơ là **của chính anh**, che để khỏi
+bị làm phiền, **không phải vì nghĩa vụ pháp lý**. Vậy nên mọi chỗ trong bản checklist này
+viện dẫn Luật Trẻ em 2016, Nghị định 56/2017/NĐ-CP và Nghị định 13/2023/NĐ-CP chỉ áp cho
+**người khác** — học sinh (mục B1) và vợ anh (mục C1) — chứ không áp cho số CCCD, số điện
+thoại và địa chỉ của anh. Với dữ liệu của anh, mức che bao nhiêu là tuỳ anh, không có
+chuẩn nào bắt buộc, và chỗ "cây A còn hiện địa chỉ" ở trên là **một lựa chọn, không phải
+một lỗi**.
+
 ---
 
 ## A. BA LỖI ĐÃ XÁC MINH ĐƯỢC, CẦN XỬ LÝ TRƯỚC KHI ĐĂNG

@@ -180,7 +180,69 @@ chứng cứ.
 
 Thư mục `Trước thao giảng` (Bài 1 dẫn tới) có 16 tệp, tôi đã mở hết: hai video,
 hai ảnh chụp sách giáo khoa và sách giáo viên, hai ảnh chụp màn hình hỏi Gemini,
-bảy bản vẽ và ảnh phân tích, một tệp đường dẫn. **Không tệp nào có mặt người.**
+bảy bản vẽ và ảnh phân tích, một tệp đường dẫn. **Không có mặt học sinh nào.**
+
+Đính chính một câu tôi viết ở lượt trước. Tôi đã ghi thư mục này "không tệp nào có
+mặt người". Câu đó sai: `gvbm - hd lam nha.jpg` có ảnh đại diện của GVBM, trong đó
+có hình một người. Không phải học sinh, nhưng vẫn là hình người, và nó dẫn sang mục
+3.4 dưới đây.
+
+### 3.4 Chỗ hở thật: tên GVBM bị che trong đơn, nhưng hở ở ảnh Bài 1 dẫn tới
+
+Đây là lỗi duy nhất về che thông tin mà tôi tìm được trong cả hai cây, và nó là lỗi
+thật.
+
+Anh đã che tên giáo viên bộ môn trong Đơn khiếu nại 11/12/2025. Tôi kiểm kỹ bản đang
+công khai (cây A Chương III `14z3llxrRgxlrN23sw4FqGZ-nuMZ2uojU`; cây B thư mục 02
+`1NrmFqEUIhCS5rIW84aO6yqBoCKBXCQn4`, cùng 1.008.547 byte): tên bị thay bằng `▇▇▇ ▇▇▇`
+ở cả hai chỗ, mất hẳn khỏi lớp text, và hộp che nằm trong pixel của ảnh trang nhúng —
+bóc bằng `pdfimages` vẫn còn. Che thật. Ba bài viết cũng chỉ gọi cô là "GVBM".
+
+Nhưng lá đơn ấy viết: *"Căn cứ vào hình ảnh chụp màn hình trao đổi giữa giáo viên
+▇▇▇ ▇▇▇ và học sinh (lúc 15:52)"*. Và đúng tấm ảnh 15:52 đó đang nằm công khai, chưa
+che, trong thư mục mà **Bài 1 dẫn thẳng**:
+
+`Trước thao giảng` → `mo hinh Toan 8a1` → `gvbm - hd lam nha.jpg`
+(`1g_5S8d1sCJoMYqJWfil8GcnP2qx0OWZ2`)
+
+Tấm đó hiện **đủ họ tên hiển thị của cô và ảnh đại diện có hình người**. Nội dung tin
+nhắn khớp từng chữ với câu mà đơn trích, nên không thể là ảnh khác.
+
+Nghĩa là: độc giả bấm một cái vào link ở Bài 1 là biết tên cô. Toàn bộ công che trong
+lá đơn mất tác dụng.
+
+**Tôi không tự sửa tệp gốc của anh.** Tôi đã dựng sẵn bản che, phủ hộp xám đúng hai chỗ
+— tên hiển thị và ảnh đại diện — và giữ nguyên tất cả những gì có giá trị chứng minh:
+mốc giờ 15:52 mà đơn dẫn chiếu, câu hỏi của học sinh, nguyên văn hai câu trả lời của
+cô, và các biểu tượng cảm xúc. Mức che đúng bằng mức anh đã tự chọn trong đơn. Anh
+quyết có thay hay không.
+
+Tệp cùng thư mục `gvbm - hd lam mo hinh.jpg` (`1rxqnreEqRmSJ9FeCFCvc6DrCkWrVY3ME`) nhẹ
+hơn: chỉ hiện tên hội thoại dạng biển số `86A11671`, không tên người, không số điện
+thoại.
+
+### 3.5 Tám ảnh tin nhắn với Hiệu trưởng: đã mở hết, không lộ số nào
+
+Cây B `05.1`–`05.5`, cây A Chương I mục `05`, `06`, `15`. Tất cả là ảnh chụp màn hình
+SMS trên iPhone; phần đầu chỉ hiện tên đã lưu trong danh bạ (`mr.Đăng`). Không tấm nào
+hiện số điện thoại, không tấm nào mở thẻ thông tin liên hệ. Ảnh chụp tin nhắn là loại
+dễ lộ số nhất nên tôi mở từng tấm chứ không đọc tên tệp.
+
+### 3.6 Nói lại cho đúng: dữ liệu của anh là lựa chọn, không phải nghĩa vụ
+
+Anh đã nói rõ thông tin cá nhân được che trong hồ sơ là **của chính anh**, che để khỏi
+bị làm phiền, không phải vì pháp lý. Tôi ghi lại cho khớp:
+
+- Với **số CCCD, số điện thoại và địa chỉ của anh**: không có chuẩn nào bắt buộc. Che
+  bao nhiêu là tuỳ anh. Nên chỗ "cây A còn hiện địa chỉ, cây B che cả địa chỉ" ở mục
+  3.2 là **một lựa chọn, không phải một lỗi** — và mức của cây A đúng với điều anh chọn
+  cho Công văn 4005 và 4006.
+- Những chỗ bản checklist viện dẫn Luật Trẻ em 2016, Nghị định 56/2017/NĐ-CP và Nghị
+  định 13/2023/NĐ-CP chỉ áp cho **người khác**: học sinh và vợ anh. Không áp cho dữ
+  liệu của anh.
+- Mục 3.4 ở trên cũng là chuyện của **người khác**, không phải của anh — nên nó không
+  nằm trong "che để khỏi bị làm phiền", mà là chuyện anh đã tự quyết che rồi nhưng chưa
+  che hết.
 
 ---
 
@@ -223,19 +285,28 @@ Ngoài ba chỗ ấy, mọi tài liệu mà ba bài viết và danh mục dẫn 
 
 ---
 
-## 6. BA VIỆC CÒN LẠI CỦA ANH
+## 6. BỐN VIỆC CÒN LẠI CỦA ANH
 
-1. **Tên thư mục và tệp còn ghi mốc 06-12-2026.** Thư mục mục 19 của cây A và
+1. **Một quyết định nên làm trước khi đăng: tấm ảnh làm lộ tên GVBM.** Xem mục 3.4.
+   Bản che tôi đã dựng sẵn nằm ở
+   `ho-so-dan-chung/anh-de-xuat-thay/gvbm - hd lam nha - da che ten va anh dai dien.jpg`.
+   Nếu anh đồng ý, anh tải tấm đó lên Drive thay cho
+   `gvbm - hd lam nha.jpg` (`1g_5S8d1sCJoMYqJWfil8GcnP2qx0OWZ2`) trong thư mục
+   `Trước thao giảng` → `mo hinh Toan 8a1`. Tôi không tự thay vì anh đã dặn không sửa
+   tài liệu gốc, và vì đây là quyết định về một người khác. Giữ nguyên cũng là một
+   lựa chọn hợp lý — chỉ cần anh biết rằng khi đó lá đơn che tên cô không còn ý nghĩa.
+
+2. **Tên thư mục và tệp còn ghi mốc 06-12-2026.** Thư mục mục 19 của cây A và
    tệp `00 – Đọc trước` trong đó vẫn mang mốc cũ. Công cụ của tôi không đổi được
    tên hai thứ ấy (Drive trả về `canEdit: false` cho thư mục 19). Nội dung thì đã
    được tệp `00b` nối tiếp. Nếu anh muốn, anh đổi tên trực tiếp trên Drive thành
    mốc 09-12-2026.
 
-2. **Họ tên Hiệu trưởng.** Ba bài viết không nêu tên; nhiều tài liệu trong hồ sơ
+3. **Họ tên Hiệu trưởng.** Ba bài viết không nêu tên; nhiều tài liệu trong hồ sơ
    công khai thì có nêu. Đây là lựa chọn của anh, không phải lỗi, nhưng hai mức
    đang lệch nhau và người đọc sẽ thấy.
 
-3. **Cây A chưa được bài nào dẫn tới.** Cả ba bài đều dẫn chân bài về cây B. Tôi
+4. **Cây A chưa được bài nào dẫn tới.** Cả ba bài đều dẫn chân bài về cây B. Tôi
    **không** thêm đường dẫn cây A vào ba bài, vì chính Bài 3 đã hẹn:
    *"Bài 4: bức tâm thư gửi Chủ tịch nước và cây thư mục hồ sơ."* Nếu anh định
    giới thiệu cây A ở Bài 4 thì hiện trạng là đúng ý anh; tôi chỉ ghi ra để chắc.
@@ -254,6 +325,7 @@ Ngoài ba chỗ ấy, mọi tài liệu mà ba bài viết và danh mục dẫn 
 | `05_So_tay_van_ban_va_don_tu.txt` | sổ tay số hiệu văn bản và đơn từ |
 | `06_Huong_dan_doc_gia_tu_tham_dinh.txt` | hướng dẫn người đọc tự kiểm |
 | `07_Checklist_che_thong_tin.md` | nhật ký rà soát che thông tin |
+| `anh-de-xuat-thay/` | bản che sẵn của tấm ảnh ở mục 3.4, chờ anh quyết — chưa đưa lên Drive |
 
 **Lưu ý quan trọng:** từ tệp `01` đến tệp `07` là **tài liệu do tôi lập**, không
 phải chứng cứ gốc. Chúng chỉ là bảng chỉ đường. Người đọc muốn thẩm định thì mở
