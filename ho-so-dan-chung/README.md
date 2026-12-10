@@ -37,7 +37,9 @@ ngày 14/11/2025 và 390 ngày sau đó.
   `[HL]` hình ảnh, video.
 - "Xứ Gù" trong bài viết là một câu chuyện ngụ ý, không phải một địa danh.
 
-## Thư mục `bai-viet-da-sua/`
+## Thư mục `bai-viet-chi-sua-duong-dan/`
 
-Ba bài viết sau khi sửa bảy chỗ nêu ở mục 2 của `00_BAO_CAO_RA_SOAT.md`.
-Bản gốc không bị thay đổi.
+Ba bài viết **giữ nguyên từng chữ** của bản đã đồng bộ. Chỉ sửa đúng một thứ:
+đường dẫn ở Bài 2 dòng 87, vốn trỏ vào một tệp riêng tư còn nguyên địa chỉ và
+số điện thoại, nay trỏ vào bản đã che đang công khai. Xem mục 2 của
+`00_BAO_CAO_RA_SOAT.md`. Thư mục này cũng giữ bản gốc của danh mục dẫn chiếu Bài 3.

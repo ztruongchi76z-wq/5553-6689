@@ -27,6 +27,72 @@ gốc** — đúng một trường hợp, là lỗi A1 dưới đây.
 
 ---
 
+## PHỤ LỤC CẬP NHẬT — 10/12/2026, SAU KHI ĐÃ MỞ TỪNG TỆP
+
+Phần dưới (A1–A3, B1–B4, C, D, E) giữ nguyên như lúc viết, để anh thấy quá trình.
+Mục này ghi những gì **đã kiểm xong bằng cách mở ảnh thật**, nên anh không phải làm lại.
+
+**B1 — Ảnh và video có mặt học sinh: ĐÃ KIỂM XONG, KHÔNG CÓ VẤN ĐỀ.**
+
+- Thư mục `Trước thao giảng`: đủ 16 tệp, đã mở hết. Hai video là
+  `gvbm - hd lam san khau.MP4` (giáo viên gửi nhóm) và `thang nang hs lam.MP4`.
+  Video thứ hai dài 15,6 giây; tôi trích 16 khung hình, mỗi giây một khung, xem từng
+  khung: **chỉ có chiếc thang nâng trên mặt bàn**, không có mặt người, không có bàn
+  tay, không có tên ai. Tiếng trong video là giọng người lớn, không nêu tên em nào.
+  Hai tệp `tt stem` là ảnh chụp màn hình anh hỏi Gemini; hai tệp `Sgk` là ảnh chụp
+  sách giáo viên trang 96 và trang cuối Bài 4 sách giáo khoa. Không tệp nào có người.
+- Ảnh tiết thao giảng ở Chương II (06.04, 06.14): **mặt học sinh bị che bằng khối đen
+  đặc**, che kín. Trang chiếu, sơ đồ lực, chữ trên bảng, dấu thời gian 14-11-2025
+  giữ nguyên — che người, không che chứng cứ. Đúng cách.
+- Thư mục `bằng chứng trực quan` (26 tệp): đã liệt kê hết tên, không có tệp nào là
+  ảnh chân dung hay ảnh lớp học chưa che.
+
+**B4 — "Che bằng hộp đen có bóc ra được không": ĐÃ KIỂM, KHÔNG BÓC ĐƯỢC.**
+
+Tôi làm phép thử mạnh hơn cách sao chép chữ: dùng `pdfimages` rút **chính tấm ảnh
+nhúng bên trong tệp PDF** ra, tức là bỏ qua mọi lớp vẽ phủ lên trên, rồi phóng to
+vùng đã che.
+
+| Tệp | Kết quả trên ảnh nhúng |
+|---|---|
+| Giấy báo tin 592 (16.11a) | vùng số CCCD là **khối đen đặc đã nung vào ảnh**; vùng số điện thoại là **khối trắng đặc** — chữ không còn tồn tại trong dữ liệu ảnh |
+| Phiếu chuyển 2329 (15.1) | vùng số điện thoại là **khối trắng đặc** |
+| Văn bản 2644 (15.3) | như trên |
+
+Ba tệp đều chỉ có đúng một ảnh nhúng, không có lớp chú thích `/Square`, `/Highlight`
+hay `/Redact` nào. **Che đã nung vào điểm ảnh, không khôi phục được.** Tên tệp
+`đã che vĩnh viễn` của anh là đúng nghĩa đen.
+
+**B3 — Tệp lạ trong thư mục công khai: ĐÃ QUÉT HẾT, SẠCH.**
+
+Tôi liệt kê **từng tệp** của cả hai cây công khai, kể cả các tệp mới thêm hôm nay,
+rồi dò tên theo các mẫu `Handoff`, `BAN GIAO`, `Chat`,
+`Gemini gop y`, `DU PHONG`, `NAP VAO`, `.zip`, `.md`, `context`. **Không có tệp nào
+trong hai cây công khai trùng các mẫu ấy.** Những tệp đáng lo nêu ở B3 nằm ở nơi khác
+trên Drive của anh, không nằm trong cây công khai.
+
+Chỉ có đúng một tệp không phải PDF/ảnh: `3- khế ước xã hội bị xé.docx` trong thư mục
+phản biện của cây B. Tôi đã bung tệp ra kiểm: tác giả ghi `Un-named`, không có nhận
+xét, không có vết sửa (`w:ins`/`w:del`), không có số CCCD, số điện thoại, email hay
+địa chỉ trong nội dung. **Sạch.** Nhưng đây là tệp Word, mà Word mang siêu dữ liệu
+theo mặc định — lần sau nên xuất PDF phẳng trước khi bỏ vào thư mục công khai.
+
+**A2 — "Cây che kỹ đang để riêng tư": CHUYỆN NÀY ANH ĐÃ GIẢI QUYẾT RỒI.**
+
+Khuyến nghị ở A2 là lập một cây công khai riêng. Anh đã làm: cây
+`19Q9sZoRPFuuN54X2cSJjmIHDQ3l2DdG2` ("CHỈ CHỪNG ĐÓ THÔI", có gắn sao) đang ở chế độ
+UNLISTED, xếp theo chương, mỗi chương có tệp `00 – Đọc trước` và có `02 – Mục lục`
+chung. Truy vấn `visibility = 'limited'` trên **cả hai cây** trả về rỗng: không còn
+tệp hay thư mục riêng tư nào bên trong. Lỗi A1 là dấu vết cuối cùng của giai đoạn cũ,
+và nay đã sửa.
+
+Một điểm còn lệch, không phải lỗi, để anh biết: **cây A che số CCCD và số điện thoại
+nhưng vẫn để hiện địa chỉ nhà** trong vài văn bản của cơ quan; **cây B che cả địa chỉ**.
+Mức của cây A đúng với điều anh vừa chọn cho Công văn 4005 và 4006 ("che cccd & sđt
+là dc"). Nếu anh muốn hai cây cùng một mức thì phải che lại địa chỉ ở cây A.
+
+---
+
 ## A. BA LỖI ĐÃ XÁC MINH ĐƯỢC, CẦN XỬ LÝ TRƯỚC KHI ĐĂNG
 
 ### A1. Đường dẫn trong Bài 2 vừa hỏng vừa là một quả bom chờ — ĐÃ SỬA trong bản text

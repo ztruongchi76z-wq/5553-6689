@@ -14,7 +14,7 @@ Câu hỏi ban đầu vẫn nằm nguyên: những gì đã dạy các con trong
 
 Ở bài trước, tôi kể Công văn 87 của Hiệu trưởng đã lấy chính việc sửa sau phản ánh để nói ban đầu không sai, và gọi những điều người phản ánh nêu ra là “không có”, “không có cơ sở”; rồi Thông báo 5553 của phường khen cách xử lý ấy là “thận trọng, cầu thị và khách quan”. Bài này đi theo những lá đơn lên các cấp để hỏi một câu khác: cơ chế sửa sai đã được kích hoạt, đơn đã được nhận, được chuyển, văn bản đã được ban hành, vậy vì sao cái sai vẫn đứng nguyên?
 
-Như bài trước, tôi không tự đặt thước đo. Thước là chữ trong chính các văn bản: yêu cầu do cơ quan tự đặt ra, điều do văn bản tự viết. Tôi chỉ đặt chúng cạnh nhau. Số trong ngoặc vuông chỉ nhóm tài liệu trong hồ sơ công khai: các số [1]–[13] tương ứng với “DANH MỤC DẪN CHIẾU – BÀI 2” đăng kèm bài này, để mọi người kiểm lại cả những gì tôi viết. Mỗi bài có danh mục riêng; số [n] của Bài 2 không trùng nghĩa với số [n] của Bài 3.
+Như bài trước, tôi không tự đặt thước đo. Thước là chữ trong chính các văn bản: yêu cầu do cơ quan tự đặt ra, điều do văn bản tự viết. Tôi chỉ đặt chúng cạnh nhau. Số trong ngoặc vuông chỉ nhóm tài liệu trong hồ sơ công khai, đường dẫn ở cuối bài, để mọi người kiểm lại cả những gì tôi viết.
 
 Nếu chỉ đếm văn bản, khó nói cơ chế không chạy. Nhưng giữa một lá đơn được chuyển và một đứa trẻ được trả lại điều đúng, còn trách nhiệm của những người nhận đơn.
 
@@ -201,7 +201,7 @@ Ngày 18/11/2026, tôi lập hai đơn riêng gửi Chánh Thanh tra tỉnh. Tô
 
 Trong đợt gửi đơn tháng 11, tính đến trước buổi làm việc, Giấy mời 1069 ngày 01/12 của Thanh tra tỉnh là văn bản phản hồi duy nhất tôi nhận được. Giấy mời ghi 14 giờ 30 ngày 07/12, tại Đà Lạt, làm việc với Đoàn kiểm tra về hai đơn cùng đề ngày 18/11. Tôi được đề nghị mang theo căn cước và “toàn bộ hồ sơ, tài liệu, bằng chứng có liên quan đến nội dung vụ việc”. [8]
 
-Giấy mời cho tôi biết giờ, nơi làm việc và hai lá đơn được hỏi đến. Nó không thay được thông báo thụ lý khiếu nại. Điều 27 Luật Khiếu nại quy định thời hạn 7 ngày làm việc kể từ ngày nhận khiếu nại thuộc thẩm quyền, đủ điều kiện; trường hợp không thụ lý phải nêu rõ lý do. (Mốc 7 ngày làm việc này là của Luật Khiếu nại sau khi được sửa đổi bởi Luật số 136/2025/QH15, có hiệu lực từ 01/7/2026; trước đó Điều 27 ghi 10 ngày. Xin lưu ý mốc hiệu lực khi đối chiếu, vì các hành vi trong hồ sơ này nằm ở cả hai thời kỳ.) Tính từ mốc phát hai bưu gửi ngày 21/11, thời hạn ấy đã qua. Đến trước buổi làm việc, tôi chưa nhận được thông báo thụ lý hay văn bản nêu lý do không thụ lý đơn khiếu nại ngày 18/11. Ngày mời tôi đến không làm thời hạn ấy bắt đầu lại. [8, 9]
+Giấy mời cho tôi biết giờ, nơi làm việc và hai lá đơn được hỏi đến. Nó không thay được thông báo thụ lý khiếu nại. Điều 27 Luật Khiếu nại quy định thời hạn 7 ngày làm việc kể từ ngày nhận khiếu nại thuộc thẩm quyền, đủ điều kiện; trường hợp không thụ lý phải nêu rõ lý do. Tính từ mốc phát hai bưu gửi ngày 21/11, thời hạn ấy đã qua. Đến trước buổi làm việc, tôi chưa nhận được thông báo thụ lý hay văn bản nêu lý do không thụ lý đơn khiếu nại ngày 18/11. Ngày mời tôi đến không làm thời hạn ấy bắt đầu lại. [8, 9]
 
 Hai đơn có hai đối tượng: một bên là hành vi của chính Thanh tra tỉnh, một bên là việc của phường. Đoàn kiểm tra được lập theo quyết định nào, kiểm tra ai? Kiểm tra phường, xác minh khiếu nại đối với chính Thanh tra tỉnh, hay cả hai? Tôi tham gia với tư cách gì trong từng việc? Đến trước buổi làm việc, tôi chưa được cung cấp quyết định ấy. Một buổi làm việc chung không được làm mất tính độc lập của hai lá đơn.
 
@@ -210,8 +210,6 @@ Trước đây, để đôn đốc phường, Thanh tra tỉnh gửi văn bản 
 Tôi mang được bản đơn của mình, vận đơn của mình, bản giấy để đối chiếu với tài liệu đã nộp. Còn bản đơn thật sự kèm văn bản 1436, sổ nhận đơn từ ngày 14 đến 22/5, chứng từ thông báo chuyển đơn, văn bản phường báo kết quả theo 2329 và 2644, sổ xử lý đơn 06/10, hồ sơ làm căn cứ cho 2960 và 3292, những thứ ấy nằm ở cơ quan. Dù mang đủ “toàn bộ hồ sơ”, tôi cũng không thể mang thay bản báo cáo mà phường phải gửi Thanh tra tỉnh.
 
 Tôi đã công khai trước buổi làm việc: giữ nguyên nội dung và yêu cầu của cả hai đơn, không rút đơn. Có mặt, giải trình hay đối chiếu tài liệu không có nghĩa là chấp nhận cách xử lý trước đó. Kết quả buổi làm việc, tôi sẽ cập nhật khi có biên bản hoặc văn bản.
-
-(Cập nhật sau mốc chốt của bài này: buổi làm việc đã diễn ra chiều 07/12/2026. Ngày 09/12/2026 tôi nhận được Công văn 4005 và Công văn 4006, cùng ban hành ngày 08/12/2026, về việc chấm dứt xử lý, giải quyết hai đơn đề ngày 18/11. Diễn biến buổi làm việc và hai công văn ấy, xin xem Bài 3, mục 7.)
 
 9/ CHỦ TRƯƠNG ĐI XUỐNG, HỒ SƠ ĐI LÊN
 
@@ -325,4 +323,3 @@ Xin chân thành cảm ơn mọi người!
 
 ―――
 Hồ sơ: https://drive.google.com/drive/folders/1sMHwMFFfCQSGKms1D0CHK8NC7xFmHq4z
-Danh mục dẫn chiếu Bài 2, gồm các nhóm [1]–[13]: đăng kèm bài này.
