@@ -211,11 +211,37 @@ nhắn khớp từng chữ với câu mà đơn trích, nên không thể là �
 Nghĩa là: độc giả bấm một cái vào link ở Bài 1 là biết tên cô. Toàn bộ công che trong
 lá đơn mất tác dụng.
 
-**Tôi không tự sửa tệp gốc của anh.** Tôi đã dựng sẵn bản che, phủ hộp xám đúng hai chỗ
-— tên hiển thị và ảnh đại diện — và giữ nguyên tất cả những gì có giá trị chứng minh:
-mốc giờ 15:52 mà đơn dẫn chiếu, câu hỏi của học sinh, nguyên văn hai câu trả lời của
-cô, và các biểu tượng cảm xúc. Mức che đúng bằng mức anh đã tự chọn trong đơn. Anh
-quyết có thay hay không.
+**Và hóa ra chính anh đã che tấm này rồi.** Trong cây B, thư mục `bằng chứng trực
+quan`, tệp `2- gv hướng dẫn làm mô hình.JPG` (`1ZFsfLWgFSJ9-92dYa5IBFbRnx8V_xTLc`) là
+tờ đối chiếu "CÔNG VĂN 87 / HỒ SƠ ĐỐI CHIẾU – 06 – Mô hình nào đã được bỏ?", và tấm
+ảnh nhúng trong đó chính là tấm 15:52 này, **đã che**: ảnh đại diện phủ tròn đen, tên
+phủ thanh đen. Cùng tin nhắn, cùng mốc giờ 15:17 / 15:52 / 15:53, cùng biểu tượng cảm
+xúc. Anh chỉ chưa thay bản thô trong thư mục nguồn.
+
+**Việc tôi đã làm.** Tôi dựng bản che theo đúng kiểu của anh — tròn đen cho ảnh đại
+diện, thanh đen cho tên — giữ nguyên mọi thứ có giá trị chứng minh: mốc 15:52 mà đơn
+dẫn chiếu, câu hỏi của học sinh, nguyên văn hai câu trả lời, cả biểu tượng cảm xúc.
+Đã đưa lên đúng thư mục `mo hinh Toan 8a1`:
+
+`gvbm - hd lam nha - đã che tên và ảnh đại diện.jpg`
+(`1yzhrKp_b3cLL_OF5bGlhaWkeBTC6D-BA`, 125.511 byte, UNLISTED — độc giả mở được)
+
+**Việc tôi không làm được.** Bản thô vẫn nằm đó. Drive trả về `canEdit: false`,
+`canTrash: false`, `canMoveItemWithinDrive: false` cho tệp
+`1g_5S8d1sCJoMYqJWfil8GcnP2qx0OWZ2`: connector này chỉ sửa, xóa hay di chuyển được
+những tệp do chính nó tạo ra, bất kể anh là chủ sở hữu. `share_file` cũng chỉ cấp
+thêm quyền chứ không thu hồi được. Nên tôi **ghi đè, xóa hay ẩn bản thô đều không
+làm được**.
+
+**Một thao tác 10 giây còn lại của anh.** Mở
+`https://drive.google.com/file/d/1g_5S8d1sCJoMYqJWfil8GcnP2qx0OWZ2/view` → xóa tệp
+`gvbm - hd lam nha.jpg`. Bản che đã nằm sẵn cạnh nó, nên xóa xong thư mục không mất gì.
+
+**Tôi cân nhắc dựng một thư mục "Trước thao giảng" sạch rồi trỏ Bài 1 sang đó, và đã
+quyết định không làm.** Lý do: phải nhân bản 16 tệp — trái điều anh dặn về bản sao dư
+thừa; phải sửa đường dẫn trong Bài 1 — trái điều anh dặn về ba bài đã đồng bộ; thư mục
+cũ vẫn công khai và bị bỏ rơi; và nếu Bài 1 đã đăng rồi thì đường dẫn cũ vẫn nằm ngoài
+đó, cách ấy không cứu được gì. Một cái xóa của anh gọn hơn và dứt điểm hơn.
 
 Tệp cùng thư mục `gvbm - hd lam mo hinh.jpg` (`1rxqnreEqRmSJ9FeCFCvc6DrCkWrVY3ME`) nhẹ
 hơn: chỉ hiện tên hội thoại dạng biển số `86A11671`, không tên người, không số điện
@@ -287,14 +313,13 @@ Ngoài ba chỗ ấy, mọi tài liệu mà ba bài viết và danh mục dẫn 
 
 ## 6. BỐN VIỆC CÒN LẠI CỦA ANH
 
-1. **Một quyết định nên làm trước khi đăng: tấm ảnh làm lộ tên GVBM.** Xem mục 3.4.
-   Bản che tôi đã dựng sẵn nằm ở
-   `ho-so-dan-chung/anh-de-xuat-thay/gvbm - hd lam nha - da che ten va anh dai dien.jpg`.
-   Nếu anh đồng ý, anh tải tấm đó lên Drive thay cho
-   `gvbm - hd lam nha.jpg` (`1g_5S8d1sCJoMYqJWfil8GcnP2qx0OWZ2`) trong thư mục
-   `Trước thao giảng` → `mo hinh Toan 8a1`. Tôi không tự thay vì anh đã dặn không sửa
-   tài liệu gốc, và vì đây là quyết định về một người khác. Giữ nguyên cũng là một
-   lựa chọn hợp lý — chỉ cần anh biết rằng khi đó lá đơn che tên cô không còn ý nghĩa.
+1. **Xóa một tệp — việc duy nhất tôi không làm được, mất 10 giây.** Xem mục 3.4.
+   Bản che đã nằm sẵn trên Drive cạnh bản thô. Anh chỉ cần mở
+   `https://drive.google.com/file/d/1g_5S8d1sCJoMYqJWfil8GcnP2qx0OWZ2/view`
+   và xóa tệp `gvbm - hd lam nha.jpg`. Drive không cho connector của tôi xóa, sửa hay
+   ẩn tệp đó vì nó không do connector tạo ra. Giữ nguyên cũng là một lựa chọn hợp lý —
+   chỉ cần anh biết rằng khi đó việc che tên cô trong lá đơn không còn ý nghĩa, vì tên
+   cô vẫn hiện ở thư mục Bài 1 dẫn tới.
 
 2. **Tên thư mục và tệp còn ghi mốc 06-12-2026.** Thư mục mục 19 của cây A và
    tệp `00 – Đọc trước` trong đó vẫn mang mốc cũ. Công cụ của tôi không đổi được
@@ -325,7 +350,7 @@ Ngoài ba chỗ ấy, mọi tài liệu mà ba bài viết và danh mục dẫn 
 | `05_So_tay_van_ban_va_don_tu.txt` | sổ tay số hiệu văn bản và đơn từ |
 | `06_Huong_dan_doc_gia_tu_tham_dinh.txt` | hướng dẫn người đọc tự kiểm |
 | `07_Checklist_che_thong_tin.md` | nhật ký rà soát che thông tin |
-| `anh-de-xuat-thay/` | bản che sẵn của tấm ảnh ở mục 3.4, chờ anh quyết — chưa đưa lên Drive |
+| `anh-de-xuat-thay/` | bản sao đúng tấm ảnh đã che ở mục 3.4, để đối chiếu — bản chính đã nằm trên Drive |
 
 **Lưu ý quan trọng:** từ tệp `01` đến tệp `07` là **tài liệu do tôi lập**, không
 phải chứng cứ gốc. Chúng chỉ là bảng chỉ đường. Người đọc muốn thẩm định thì mở

@@ -124,10 +124,24 @@ lắp cột nhà"), nên không thể là ảnh khác.
 Hệ quả: ba bài viết gọi cô là "GVBM", lá đơn che tên cô bằng hộp đen — nhưng độc giả bấm
 một cái vào link ở Bài 1 là biết tên cô. Công che trong đơn thành công cốc.
 
-Tôi **không tự sửa** tệp gốc của anh. Tôi đã dựng sẵn bản che, giữ nguyên mốc giờ 15:52
-mà đơn dẫn chiếu, câu hỏi của học sinh và nguyên văn câu trả lời của cô; chỉ phủ hộp xám
-lên tên hiển thị và ảnh đại diện — đúng bằng mức anh đã tự che trong đơn. Anh quyết có
-thay hay không.
+Và chính anh đã che tấm này rồi: cây B, thư mục `bằng chứng trực quan`, tệp
+`2- gv hướng dẫn làm mô hình.JPG` (`1ZFsfLWgFSJ9-92dYa5IBFbRnx8V_xTLc`) là tờ đối chiếu
+số 06, trong đó tấm 15:52 đã được phủ tròn đen lên ảnh đại diện và thanh đen lên tên.
+Anh chỉ chưa thay bản thô trong thư mục nguồn.
+
+**Đã làm:** dựng bản che theo đúng kiểu ấy (tròn đen, thanh đen), giữ nguyên mốc 15:52,
+câu hỏi của học sinh, nguyên văn hai câu trả lời và biểu tượng cảm xúc; đã đưa lên đúng
+thư mục `mo hinh Toan 8a1` với tên
+`gvbm - hd lam nha - đã che tên và ảnh đại diện.jpg`
+(`1yzhrKp_b3cLL_OF5bGlhaWkeBTC6D-BA`, UNLISTED).
+
+**Không làm được:** xóa hoặc ghi đè bản thô. Drive trả `canEdit`, `canTrash`,
+`canMoveItemWithinDrive` đều `false` cho `1g_5S8d1sCJoMYqJWfil8GcnP2qx0OWZ2` —
+connector chỉ đụng được tệp do chính nó tạo. `share_file` chỉ cấp quyền, không thu hồi.
+
+**Còn lại cho anh:** mở
+`https://drive.google.com/file/d/1g_5S8d1sCJoMYqJWfil8GcnP2qx0OWZ2/view` và xóa tệp
+`gvbm - hd lam nha.jpg`. Bản che đã nằm cạnh nó nên không mất chứng cứ nào.
 
 Tệp còn lại trong cùng thư mục, `gvbm - hd lam mo hinh.jpg`
 (`1rxqnreEqRmSJ9FeCFCvc6DrCkWrVY3ME`), chỉ hiện tên hội thoại dạng biển số `86A11671`,
