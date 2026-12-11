@@ -356,3 +356,101 @@ Ngoài ba chỗ ấy, mọi tài liệu mà ba bài viết và danh mục dẫn 
 phải chứng cứ gốc. Chúng chỉ là bảng chỉ đường. Người đọc muốn thẩm định thì mở
 chính văn bản của cơ quan và chứng từ bưu chính; đừng dùng mấy tệp này thay cho
 bản gốc.
+
+---
+
+# PHỤ LỤC 11/12/2026 — RÀ SOÁT BÀI 2 VÀ BÀI 3 TRÊN BA BẢN THẢO MỚI NHẤT
+
+Anh gửi lại ba bản thảo mới nhất ngày 11/12/2026 kèm câu hỏi: Bài 2 và Bài 3 đã
+đủ tài liệu và đã che chưa.
+
+## A. Đối chiếu bản thảo mới với bản đã rà
+
+| Bài | Kết quả đối chiếu |
+|---|---|
+| Bài 3 | **Trùng từng byte** với bản đã rà (`sha256 6b4abdc2…`). Mọi kết luận cũ giữ nguyên. |
+| Bài 2 | Giống hệt bản cũ, **khác đúng một dòng**: dòng 87. |
+| Bài 1 | **Đã thay đổi** — bản anh dán trong hội thoại có thêm phần biển báo giao thông và Bản cam kết ATGT ngày 02/12/2026; bản trong kho chưa có phần ấy (59.278 byte so với khoảng 61.000 byte). Cần anh gửi tệp để cập nhật danh mục dẫn chiếu Bài 1. |
+
+## B. Bài 2 — đủ tài liệu, còn một đường dẫn hỏng
+
+43/43 đường dẫn trong `02_Danh_muc_dan_chieu_Bai_2.txt` phân giải vào hai cây hồ
+sơ công khai, không đường dẫn nào trỏ ra ngoài, không tệp nào ở chế độ riêng tư.
+
+Lỗi duy nhất, vẫn là lỗi đã báo ngày 10/12 và chưa được sửa trong bản thảo:
+
+| Dòng 87 | |
+|---|---|
+| Đang trỏ | `1yDwFny_fRIwtu7v_lM7c6OHr4keGGdSH` — đã kiểm lại ngày 11/12: **visibility PRIVATE**, nằm trong thư mục dựng bài, độc giả bấm vào gặp màn hình yêu cầu quyền truy cập |
+| Phải trỏ | `1z2XaDJUCt38oO6WZMTGqxbZqtLFsJz3u` — "06 – 16-07-2026 – Đơn bổ sung phường nhận 19-07 – đã che vĩnh viễn.pdf", UNLISTED, nằm trong cây B / "02 Các đơn đã gửi" mà chân Bài 2 dẫn tới |
+
+Cùng một văn bản, cùng số thứ tự 06; bản phải trỏ là bản đã che vĩnh viễn và nằm
+trong đúng thư mục mà bài viết hứa với độc giả.
+
+## C. Bài 3 — đủ tài liệu, không phải sửa gì
+
+63/63 đường dẫn phân giải vào hai cây, tất cả mở được, không tệp nào riêng tư.
+
+## D. Che thông tin — đạt cho cả hai bài
+
+Đối chiếu theo mã mục giữa kho "bản che" riêng của anh và các tệp đang công khai:
+52 mã có ở cả hai bên, **42 mã trùng từng byte**. 10 mã còn lại đã truy từng cái:
+4 mã là va chạm giả với cách đánh số phân cấp (3.3.1.1, 1.2.21…); 4 mã là bản
+chép Google Docs, một dạng tài liệu khác, đã UNLISTED; 2 mã (`17.17a`, `07.9`)
+đã mở ra kiểm tận nơi và sạch — không số căn cước, không số điện thoại, không
+email, không địa chỉ; các dãy 9–12 chữ số đều là mã vận đơn EMS/Viettel Post.
+
+## E. Hai danh mục dẫn chiếu đã đưa lên Drive
+
+Trước hôm nay, bộ tệp anh đính kèm khi đăng chỉ có danh mục Bài 3, trong khi Bài
+2 hứa với độc giả rằng các số trong ngoặc vuông [1]–[13] tra được trong hồ sơ
+công khai. Đã đặt hai danh mục còn thiếu vào gốc cây B, cùng chỗ và cùng quyền
+"ai có đường dẫn cũng mở" như danh mục Bài 3:
+
+| Bài | Tệp trên Drive |
+|---|---|
+| Bài 1 | `1Hg7Sm5au0VCI5AjZ_TBhrmgSfkU637Yc` — "00 – Danh mục dẫn chiếu Bài 1 – đi theo thứ tự các mục của bài.txt" |
+| Bài 2 | `179BbABK8_V3dVsGCy9JoytKEWpP6zbHN` — "00 – Danh mục dẫn chiếu Bài 2 – tra số trong ngoặc vuông [1] đến [13].txt" |
+
+Cả hai đều `canTrash: true`, nên nếu anh không muốn giữ thì xoá được ngay.
+
+Bản để đính kèm khi đăng nằm ở `bo-dinh-kem-khi-dang/`.
+
+## F. CHỖ HỞ THẬT MỚI PHÁT HIỆN — tên học sinh
+
+Thư mục **ATGT** (`19k31H1FW9ZhgezPfzlzRH3A_UFWFmELG`, tạo ngày 10/12/2026, chế
+độ "ai có đường dẫn cũng mở") chứa `IMG_2183.JPG`
+(`12UDAPhI5T9IlDUVGXBjOLxs_4t45yeOW`): ảnh chụp **Bản cam kết chấp hành pháp
+luật về trật tự, an toàn giao thông ngày 02/12/2026**. Dòng viết tay ghi **họ và
+tên đầy đủ của con anh, kèm lớp 9A1**.
+
+Suốt ba bài viết và toàn bộ hồ sơ công khai, tên cháu chưa từng xuất hiện. Bài 1
+bản mới có câu "Xin mọi người xem ảnh" ngay đoạn này, nên tấm ảnh nhiều khả năng
+sẽ được đăng kèm.
+
+Đã xử lý: che dòng tên bằng thanh đen dán phẳng; **giữ nguyên** "Lớp: 9.A1" (bài
+viết đã công khai lớp 9A1), tiêu đề, ngày 02/12/2026, tên cơ quan, toàn bộ nội
+dung cam kết và hai ô ký. Bản che đã tải lên cùng thư mục:
+`1w_xkZ0sPZw1RHLTYrQ10sa-MDQqLqU0O` — "IMG_2183 – Bản cam kết ATGT 02-12-2026 –
+đã che tên học sinh.jpg". Bản dự phòng ở `anh-de-xuat-thay/`.
+
+**Việc của anh:** xoá `IMG_2183.JPG` bản gốc (Drive không cho đầu nối này xoá tệp
+do anh tạo).
+
+## G. Bốn ảnh biển báo — dùng được
+
+`IMG_2188`, `IMG_2189`, `IMG_2190`, `IMG_2191` đã mở từng tấm. Biển cấm dừng xe
+và đỗ xe trước trường cũ (đường Lê Lợi, 06/11/2026 14:21) và tại điểm học tạm
+(22/11/2026 11:55–11:56), có mốc thời gian và toạ độ in sẵn trên ảnh. Không mặt
+học sinh nào nhận diện được, không đọc được biển số xe nào. Toạ độ in trên ảnh
+đều là nơi công cộng, không phải nhà riêng.
+
+Bốn tệp video trong cùng thư mục (quay sáng 10/12/2026) **chưa kiểm**; cần biết
+anh có định đăng kèm không.
+
+## H. Chỗ hở cũ đã đóng
+
+`gvbm - hd lam nha.jpg` (`1g_5S8d1sCJoMYqJWfil8GcnP2qx0OWZ2`) nay đã ở trạng thái
+`trashed: true` — anh đã bỏ vào thùng rác. Lưu ý: **trong 30 ngày, người có
+đường dẫn cũ vẫn mở được tệp trong thùng rác.** Muốn đóng hẳn ngay thì xoá vĩnh
+viễn trong Thùng rác của Drive.

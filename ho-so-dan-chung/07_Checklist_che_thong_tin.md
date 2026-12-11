@@ -434,3 +434,42 @@ hoặc dùng bộ lọc chia sẻ "Bất kỳ ai có đường liên kết".
 4. **A3 / C1** — hai quyết định về tên Hiệu trưởng và về dân tộc của vợ anh.
 5. **B2, B4** — thay bản chưa che, kiểm hộp đen bóc được.
 6. **A2** — lập thư mục `CÔNG KHAI` gọn gàng, trỏ danh mục vào đó.
+
+---
+
+## PHỤ LỤC CẬP NHẬT — 11/12/2026
+
+### Mục mới: F1 — TÊN HỌC SINH TRONG ẢNH BẢN CAM KẾT ATGT — ĐÃ XỬ LÝ
+
+- **Tệp:** `IMG_2183.JPG` (`12UDAPhI5T9IlDUVGXBjOLxs_4t45yeOW`), thư mục ATGT
+  (`19k31H1FW9ZhgezPfzlzRH3A_UFWFmELG`), chế độ UNLISTED.
+- **Nội dung hở:** dòng viết tay "Họ và tên học sinh: …" ghi đủ họ tên con anh,
+  kèm "Lớp: 9.A1", trên Bản cam kết ATGT ngày 02/12/2026.
+- **Vì sao nghiêm trọng:** ba bài viết và toàn bộ hồ sơ công khai không có tên
+  cháu ở bất kỳ đâu. Bài 1 bản mới dẫn "Xin mọi người xem ảnh" ngay đoạn này.
+- **Đã làm:** che dòng tên bằng thanh đen dán phẳng (không phải lớp phủ gỡ được).
+  Giữ nguyên "Lớp: 9.A1", tiêu đề, ngày, tên cơ quan, toàn bộ nội dung cam kết,
+  hai ô ký. Bản che: `1w_xkZ0sPZw1RHLTYrQ10sa-MDQqLqU0O`.
+- **Còn lại cho anh:** xoá bản gốc `IMG_2183.JPG`.
+
+### B4 (tiếp) — `gvbm - hd lam nha.jpg` đã vào thùng rác
+
+Kiểm ngày 11/12: `trashed: true`. Chưa đóng hẳn: người có đường dẫn cũ vẫn mở
+được trong 30 ngày. Xoá vĩnh viễn trong Thùng rác thì đóng ngay.
+
+### Bốn ảnh biển báo — đạt
+
+`IMG_2188`, `IMG_2189`, `IMG_2190`, `IMG_2191`: không mặt người nhận diện được,
+không biển số xe đọc được, toạ độ in trên ảnh đều là nơi công cộng.
+
+### Bốn video trong thư mục ATGT — CHƯA KIỂM
+
+`20261210_112336.MOV`, `20261210_112249.MOV`, `20261210_112419.MOV`,
+`1K9F72JA2_4SBCKO.MP4`. Quay sáng 10/12/2026, nhiều khả năng ở khu vực cổng
+trường. Nếu đăng kèm thì phải kiểm mặt học sinh và biển số xe trước.
+
+### Bài 2 và Bài 3 — che: ĐẠT
+
+Đối chiếu mã mục giữa kho "bản che" riêng và các tệp đang công khai: 52 mã trùng
+cả hai bên, 42 mã trùng từng byte; 10 mã còn lại đã truy hết và giải thích xong
+(xem `00_BAO_CAO_RA_SOAT.md`, phụ lục 11/12/2026, mục D).
